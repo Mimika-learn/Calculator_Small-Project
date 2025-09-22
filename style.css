@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* in google font, there's 2 option to get fonts. by <link> or @import. @import used in css file while <link> used in html head, for faster loading and foward use <link>. */
+
+* {
+  font-family: "Poppins", sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #6A7E9B;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: #111827;
+  padding: 30px;
+  width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+.cals-text {
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #1f2937;
+  border-radius: 10px;
+}
+
+.cals-text p{
+  width: 100%;
+  font-size: 3rem;
+  text-align: end;
+  color: #d1d5db;
+  word-wrap: break-word;
+  word-break: break-all;
+}
+
+button {
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  height: 65px;
+  width: 65px;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.cals-keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.key-zero {
+  grid-column: span 2;
+  width: 100%;
+  border-radius: 14px;
+}
+
+.key-operate {
+  background: #14b8a6;
+  color: #EFFFAF;
+}
+
+.key-others {
+  background: #374151;
+  color: #e5eb7e;
+}
+
+.numbers {
+  background: #232E45;
+  color: #f3f4f6;
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+/*
+Novelty:
+- "*" means global selector, it means, selecting the font for all. svg, canvas, perfomance can be affected, for larger and foward project better use body selector. 
+- there's shorthand in css that can include all combination. ex: instead of background-color:, you can use background: for combination. use it foward to minimize.
+> shortcut
+- p30 = padding: 30px;
+- w30 = width: 30px;
+- mb20 = margin-bottom: 20px;
+- bsh10 = box-shadow: 10px;
+- bs10 = border-style: 10px;
+*/
